@@ -11,7 +11,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Luizfbm/Luizfbm/main/assets/intro-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Luizfbm/Luizfbm/main/assets/intro-light.svg" />
-  <img width="100%" alt="I take messy operations in healthcare, education, ERP and customer support and get them live. AI only comes in when it cuts time or risk. Right now I'm a full stack developer at PVT Software in Vitória, Brazil. My projects, with the code and the decisions behind each one, are on my portfolio." src="https://raw.githubusercontent.com/Luizfbm/Luizfbm/main/assets/intro-dark.svg" />
+  <img width="100%" alt="I take slow or manual processes and turn them into software that runs on its own, end to end. AI agents handle the repetitive part, and people keep the work that matters. Right now I'm a full stack developer at PVT Software in Vitória, Brazil. My projects, with the code and the decisions behind each one, are on my portfolio." src="https://raw.githubusercontent.com/Luizfbm/Luizfbm/main/assets/intro-dark.svg" />
 </picture>
 
 <br /><br />
