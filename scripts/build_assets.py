@@ -33,8 +33,8 @@ W = 880
 PORTFOLIO = "portfolio.luizfbm.win"
 
 INTRO_LEAD = (
-    "I take messy operations in healthcare, education, ERP and customer support "
-    "and get them live. AI only comes in when it cuts time or risk."
+    "I take slow or manual processes and turn them into software that runs on its own, "
+    "end to end. AI agents handle the repetitive part, and people keep the work that matters."
 )
 INTRO_REST = (
     "Right now I'm a full stack developer at PVT Software in Vitória, Brazil. "
